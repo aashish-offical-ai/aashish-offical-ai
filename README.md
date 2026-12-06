@@ -1,15 +1,21 @@
 <!-- ================= HEADER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Aashish%20Gupta&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%7C%20Python%20%7C%20SQL%20%7C%20Data%20Visualization&descAlignY=60&descSize=16" alt="Aashish Gupta profile banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00C9A7&height=220&section=header&text=Aashish%20Gupta&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%7C%20Python%20%7C%20SQL%20%7C%20Data%20Visualization&descAlignY=60&descSize=16" alt="Aashish Gupta profile banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Aspiring+Data+Analyst;Turning+Raw+Data+into+Useful+Insights;Learning+Python+%7C+SQL+%7C+Pandas;Building+Data+Analysis+Projects" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=Aspiring+Data+Analyst;Turning+Raw+Data+into+Useful+Insights;Learning+Python+%7C+SQL+%7C+Pandas;Building+Data+Analysis+Projects" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aashish-offical-ai&label=PROFILE%20VIEWS&color=00D4FF&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/aashish-offical-ai?label=FOLLOWERS&style=for-the-badge&color=blue" alt="GitHub followers" />
+  <img src="https://img.shields.io/badge/ANALYZE-00C9A7?style=flat-square" alt="Analyze" />
+  <img src="https://img.shields.io/badge/LEARN-2575FC?style=flat-square" alt="Learn" />
+  <img src="https://img.shields.io/badge/BUILD-6A11CB?style=flat-square" alt="Build" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aashish-offical-ai&label=PROFILE%20VIEWS&color=00E5FF&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/aashish-offical-ai?label=FOLLOWERS&style=for-the-badge&color=8A2BE2" alt="GitHub followers" />
   <a href="https://github.com/aashish-offical-ai"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
@@ -43,24 +49,24 @@ I am building my skills through hands-on projects and practical exercises using 
 ### 💻 Programming & Query Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-7B68EE?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
 ### 📊 Data Analysis & Visualization
 <p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Pandas-8E44AD?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-00A6A6?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-3498DB?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Excel-16A085?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
 </p>
 
 ### 🗄️ Database & Development Tools
 <p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/MySQL-7B68EE?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Jupyter-E67E22?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F1C40F?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/Git-E74C3C?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-34495E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 ---
@@ -107,12 +113,12 @@ A Python project focused on file operations and file handling practice.
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=aashish-offical-ai&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=aashish-offical-ai&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=aashish-offical-ai&show_icons=true&theme=radical&hide_border=true" alt="GitHub statistics" />
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=aashish-offical-ai&theme=radical&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aashish-offical-ai&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aashish-offical-ai&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
 
 ---
@@ -120,11 +126,11 @@ A Python project focused on file operations and file handling practice.
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/aashish-offical-ai"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/aashish-offical-ai"><img src="https://img.shields.io/badge/GitHub-34495E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 <p align="center">⭐ <i>Learning every day, building step by step, and turning data into insights.</i> ⭐</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=110&section=footer" alt="Footer banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00C9A7&height=110&section=footer" alt="Footer banner" width="100%" />
 </p>
